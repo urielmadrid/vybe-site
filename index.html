@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>VYBE — That’s the point.</title>
+    <meta
+      name="description"
+      content="VYBE: energético em lata nos sabores Laranja, Maçã Verde e Framboesa."
+    />
+    <meta name="theme-color" content="#F9D5B2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="VYBE — That’s the point." />
+    <meta property="og:description" content="Energético em lata nos sabores Laranja, Maçã Verde e Framboesa." />
+    <!-- Imagem de compartilhamento: ao publicar, trocar pelo endereço completo (https://SEU-DOMINIO/og-image.jpg), senão WhatsApp e Instagram não a leem. -->
+    <meta property="og:image" content="./og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="VYBE: latas de energético Laranja, Maçã Verde e Framboesa." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="./og-image.jpg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preload" as="image" href="./textures/label-laranja.webp" />
+    <link rel="prefetch" as="image" href="./textures/label-maca-verde.webp" />
+    <link rel="prefetch" as="image" href="./textures/label-framboesa.webp" />
+    <!-- Sem JavaScript: esconde a cena (que depende de JS) e mostra o passo a passo abaixo. Estilos próprios, sem depender do styles.css. -->
+    <noscript>
+      <style>
+        html, body { margin: 0; background: #f9d5b2; }
+        .story { height: auto !important; }
+        .hero { display: none !important; }
+        .foot { display: none !important; }
+        .nexa { display: none !important; }
+        .preloader { display: none !important; }
+        .nojs { display: flex !important; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="f-orange" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="44" fill="currentColor"/>
+          <circle cx="50" cy="50" r="34" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/>
+          <g stroke="#fff" stroke-width="3" opacity=".55" stroke-linecap="round"><path d="M50 50V18M50 50l23-23M50 50h32M50 50l23 23M50 50V82M50 50L27 73M50 50H18M50 50L27 27"/></g>
+        </symbol>
+        <symbol id="f-apple" viewBox="0 0 100 100">
+          <path d="M50 28C38 14 12 22 12 52c0 24 16 40 28 40 5 0 7-3 10-3s5 3 10 3c12 0 28-16 28-40 0-30-26-38-38-24z" fill="currentColor"/>
+          <path d="M50 28c0-9 3-16 9-21" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M56 14c10-8 22-6 26 0-8 8-20 8-26 0z" fill="currentColor"/>
+        </symbol>
+        <symbol id="f-rasp" viewBox="0 0 100 100">
+          <path d="M50 14c-8 0-12 4-14 8-8 0-16 6-16 16 0 4 1 7 3 10-4 4-5 8-5 12 0 14 12 26 32 26s32-12 32-26c0-4-1-8-5-12 2-3 3-6 3-10 0-10-8-16-16-16-2-4-6-8-14-8z" fill="currentColor"/>
+          <g fill="#fff" opacity=".5"><circle cx="38" cy="42" r="5"/><circle cx="58" cy="40" r="5"/><circle cx="48" cy="56" r="5"/><circle cx="30" cy="60" r="5"/><circle cx="66" cy="58" r="5"/><circle cx="46" cy="74" r="5"/></g>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="preloader" id="preloader" role="status" aria-label="Carregando">
+      <svg class="preloader__can" viewBox="0 0 80 150" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="plc"><path d="M14 22 Q14 8 30 8 H50 Q66 8 66 22 V132 Q66 142 56 142 H24 Q14 142 14 132 Z"/></clipPath>
+        </defs>
+        <g clip-path="url(#plc)">
+          <g class="preloader__liquid">
+            <rect x="-10" y="0" width="100" height="170" class="preloader__fill"/>
+            <path class="preloader__wave" d="M-80 0 Q-60 -9 -40 0 T0 0 T40 0 T80 0 T120 0 T160 0 V14 H-80 Z"/>
+          </g>
+        </g>
+        <path d="M14 22 Q14 8 30 8 H50 Q66 8 66 22 V132 Q66 142 56 142 H24 Q14 142 14 132 Z" class="preloader__outline"/>
+        <ellipse cx="40" cy="12" rx="17" ry="4" class="preloader__outline"/>
+      </svg>
+      <span class="preloader__logo" role="img" aria-label="VYBE"></span>
+    </div>
+    <main>
+      <div class="story" id="story">
+      <section class="hero" id="hero" aria-label="VYBE">
+        <div class="hero__sky" aria-hidden="true"></div>
+        <div class="hero__fruits" aria-hidden="true">
+          <span class="hf" style="--x:6%;--y:8%;--s:120px;--d:0.55;--r:-14deg;--dur:9s;--delay:0s"><svg viewBox="0 0 100 100"><use href="#f-orange"/></svg></span>
+          <span class="hf" style="--x:86%;--y:6%;--s:96px;--d:0.8;--r:16deg;--dur:11s;--delay:1.2s"><svg viewBox="0 0 100 100"><use href="#f-apple"/></svg></span>
+          <span class="hf" style="--x:14%;--y:28%;--s:84px;--d:0.7;--r:10deg;--dur:8s;--delay:0.6s"><svg viewBox="0 0 100 100"><use href="#f-rasp"/></svg></span>
+          <span class="hf" style="--x:91%;--y:26%;--s:110px;--d:1.0;--r:-8deg;--dur:10s;--delay:2s"><svg viewBox="0 0 100 100"><use href="#f-orange"/></svg></span>
+          <span class="hf" style="--x:4%;--y:31%;--s:92px;--d:0.9;--r:-18deg;--dur:12s;--delay:0.3s"><svg viewBox="0 0 100 100"><use href="#f-apple"/></svg></span>
+          <span class="hf" style="--x:94%;--y:31%;--s:100px;--d:0.8;--r:14deg;--dur:9s;--delay:1.6s"><svg viewBox="0 0 100 100"><use href="#f-rasp"/></svg></span>
+          <span class="hf" style="--x:30%;--y:6%;--s:70px;--d:0.45;--r:20deg;--dur:10s;--delay:0.9s"><svg viewBox="0 0 100 100"><use href="#f-orange"/></svg></span>
+          <span class="hf" style="--x:68%;--y:5%;--s:76px;--d:0.5;--r:-10deg;--dur:11s;--delay:0.4s"><svg viewBox="0 0 100 100"><use href="#f-apple"/></svg></span>
+        </div>
+
+        <h1 class="hero__tagline" id="tagline">That’s the point.</h1>
+
+        <div class="hero__logo" id="logo" role="img" aria-label="VYBE"></div>
+
+        <div class="hero__stage" id="stage" aria-hidden="true"></div>
+        <p class="sr-only">
+          Latas de energético VYBE entrando em cena sobre a água: sabor Laranja e, ao rolar a página, Maçã Verde e Framboesa.
+        </p>
+
+        <div class="hero__flash" id="flash" aria-hidden="true"></div>
+        <div class="hero__scroll" id="scroll-hint" aria-hidden="true">Role</div>
+      </section>
+      </div>
+      <section class="nexa" id="nexa" aria-labelledby="nexa-title">
+        <div class="nexa__in">
+          <p class="nexa__kicker">Made by Nexa</p>
+          <h2 class="nexa__title" id="nexa-title">Quer um site assim?</h2>
+          <p class="nexa__sub">A VYBE nasceu na Nexa: identidade, site e movimento.</p>
+
+          <div class="nexa__cards">
+            <article class="nexa__card nexa__card--contact" aria-labelledby="nexa-c1">
+              <h3 class="nexa__h" id="nexa-c1">Fale com a gente</h3>
+              <p class="nexa__p">Chame a Nexa pelo canal que preferir.</p>
+              <ul class="nexa__list">
+                <li>
+                  <a class="nexa__row" href="https://wa.me/5553991456599?text=Oi%2C%20Nexa!%20Vi%20o%20site%20da%20VYBE%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener noreferrer">
+                    <svg class="nexa__ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7L4 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.2c.3 2.6 2.7 5 5.4 5.6l1.3-1.5-2-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-2z" fill="currentColor"/></svg>
+                    <span class="nexa__lab">WhatsApp</span><span class="nexa__val">(53) 99145-6599</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="nexa__row" href="https://instagram.com/nexamp_" target="_blank" rel="noopener noreferrer">
+                    <svg class="nexa__ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.8" cy="7.3" r="1.1" fill="currentColor"/></svg>
+                    <span class="nexa__lab">Instagram</span><span class="nexa__val">@nexamp_</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="nexa__row" href="mailto:contato@nexa-mp.com.br">
+                    <svg class="nexa__ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 7.5l7.5 5.8 7.5-5.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                    <span class="nexa__lab">E-mail</span><span class="nexa__val">contato@nexa-mp.com.br</span>
+                  </a>
+                </li>
+              </ul>
+              <a class="nexa__more" href="https://www.nexa-mp.com.br" target="_blank" rel="noopener noreferrer">Conhecer a Nexa <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="nexa__card nexa__card--form" aria-labelledby="nexa-c2">
+              <h3 class="nexa__h" id="nexa-c2">Conte sobre o seu projeto</h3>
+              <p class="nexa__p">Preencha o formulário da Nexa e a equipe entra em contato.</p>
+              <a class="nexa__btn" href="https://www.nexa-mp.com.br/formulario" target="_blank" rel="noopener noreferrer">Preencher formulário <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <footer class="foot" id="footer">
+        <div class="foot__top">
+          <span class="foot__logo" role="img" aria-label="VYBE"></span>
+          <p class="foot__tag">That’s the point.</p>
+          <a class="foot__ig" href="https://instagram.com/vybe_energ" target="_blank" rel="noopener noreferrer">@vybe_energ</a>
+          <p class="foot__credit">© 2026 VYBE · Identidade, site e movimento: <a href="https://www.nexa-mp.com.br" target="_blank" rel="noopener noreferrer">Nexa</a></p>
+        </div>
+        <div class="foot__cans" aria-hidden="true">
+        <svg class="foot__can foot__can--o" viewBox="0 0 400 380" focusable="false" aria-hidden="true">
+          <defs>
+            <linearGradient id="fb1" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#D96800"/><stop offset=".22" stop-color="#FF8A1E"/><stop offset=".38" stop-color="#FFB45F"/><stop offset=".55" stop-color="#FF8A1E"/><stop offset="1" stop-color="#D96800"/>
+            </linearGradient>
+            <linearGradient id="fs1" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#EBD7BC"/><stop offset=".35" stop-color="#FFF3E2"/><stop offset=".6" stop-color="#FFF8EE"/><stop offset="1" stop-color="#E7D2B6"/>
+            </linearGradient>
+          </defs>
+          <rect x="50" y="176" width="300" height="210" fill="url(#fb1)"/>
+          <path d="M50 182 C50 150 68 124 92 104 L308 104 C332 124 350 150 350 182 Z" fill="url(#fs1)"/>
+          <ellipse cx="200" cy="102" rx="120" ry="22" fill="#C9CFD3"/>
+          <ellipse cx="200" cy="100" rx="112" ry="19" fill="#E9EDEF"/>
+          <ellipse cx="200" cy="101" rx="84" ry="12" fill="#D8DDE0" stroke="#BFC6CA" stroke-width="2"/>
+          <circle cx="200" cy="102" r="5" fill="#B9C0C4"/>
+          <g class="foot__tab">
+            <path d="M184 96 Q200 90 216 96 L222 108 C232 112 230 126 200 128 C170 126 168 112 178 108 Z" fill="#F4F6F7" stroke="#B9C0C4" stroke-width="2"/>
+            <ellipse cx="200" cy="117" rx="12" ry="7" fill="#C9CFD3"/>
+          </g>
+        </svg>
+        <svg class="foot__can foot__can--v" viewBox="0 0 400 380" focusable="false" aria-hidden="true">
+          <defs>
+            <linearGradient id="fb2" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#188A0C"/><stop offset=".22" stop-color="#2DB41B"/><stop offset=".38" stop-color="#7DDC5B"/><stop offset=".55" stop-color="#2DB41B"/><stop offset="1" stop-color="#188A0C"/>
+            </linearGradient>
+            <linearGradient id="fs2" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#EBD7BC"/><stop offset=".35" stop-color="#FFF3E2"/><stop offset=".6" stop-color="#FFF8EE"/><stop offset="1" stop-color="#E7D2B6"/>
+            </linearGradient>
+          </defs>
+          <rect x="50" y="176" width="300" height="210" fill="url(#fb2)"/>
+          <path d="M50 182 C50 150 68 124 92 104 L308 104 C332 124 350 150 350 182 Z" fill="url(#fs2)"/>
+          <ellipse cx="200" cy="102" rx="120" ry="22" fill="#C9CFD3"/>
+          <ellipse cx="200" cy="100" rx="112" ry="19" fill="#E9EDEF"/>
+          <ellipse cx="200" cy="101" rx="84" ry="12" fill="#D8DDE0" stroke="#BFC6CA" stroke-width="2"/>
+          <circle cx="200" cy="102" r="5" fill="#B9C0C4"/>
+          <g class="foot__tab">
+            <path d="M184 96 Q200 90 216 96 L222 108 C232 112 230 126 200 128 C170 126 168 112 178 108 Z" fill="#F4F6F7" stroke="#B9C0C4" stroke-width="2"/>
+            <ellipse cx="200" cy="117" rx="12" ry="7" fill="#C9CFD3"/>
+          </g>
+        </svg>
+        <svg class="foot__can foot__can--r" viewBox="0 0 400 380" focusable="false" aria-hidden="true">
+          <defs>
+            <linearGradient id="fb3" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#C93A44"/><stop offset=".22" stop-color="#FB5A60"/><stop offset=".38" stop-color="#FF8E92"/><stop offset=".55" stop-color="#FB5A60"/><stop offset="1" stop-color="#C93A44"/>
+            </linearGradient>
+            <linearGradient id="fs3" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#EBD7BC"/><stop offset=".35" stop-color="#FFF3E2"/><stop offset=".6" stop-color="#FFF8EE"/><stop offset="1" stop-color="#E7D2B6"/>
+            </linearGradient>
+          </defs>
+          <rect x="50" y="176" width="300" height="210" fill="url(#fb3)"/>
+          <path d="M50 182 C50 150 68 124 92 104 L308 104 C332 124 350 150 350 182 Z" fill="url(#fs3)"/>
+          <ellipse cx="200" cy="102" rx="120" ry="22" fill="#C9CFD3"/>
+          <ellipse cx="200" cy="100" rx="112" ry="19" fill="#E9EDEF"/>
+          <ellipse cx="200" cy="101" rx="84" ry="12" fill="#D8DDE0" stroke="#BFC6CA" stroke-width="2"/>
+          <circle cx="200" cy="102" r="5" fill="#B9C0C4"/>
+          <g class="foot__tab">
+            <path d="M184 96 Q200 90 216 96 L222 108 C232 112 230 126 200 128 C170 126 168 112 178 108 Z" fill="#F4F6F7" stroke="#B9C0C4" stroke-width="2"/>
+            <ellipse cx="200" cy="117" rx="12" ry="7" fill="#C9CFD3"/>
+          </g>
+        </svg>
+        </div>
+      </footer>
+    </main>
+
+    <noscript>
+      <section class="nojs" aria-labelledby="nojs-title">
+        <style>
+          .nojs { box-sizing: border-box; min-height: 100vh; min-height: 100svh; padding: 28px 18px 48px; flex-direction: column; align-items: center;
+            background: linear-gradient(180deg, #fbe9d4 0%, #f9d5b2 55%, #f1c294 100%); color: #c24a00;
+            font-family: Inter, "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; line-height: 1.5; }
+          .nojs *, .nojs *::before, .nojs *::after { box-sizing: border-box; }
+          .nojs__logo { width: min(78vw, 520px); height: auto; margin: 4px 0 18px; filter: drop-shadow(0 10px 24px rgba(150, 80, 20, 0.25)); }
+          .nojs__card { width: 100%; max-width: 640px; padding: 26px 22px; border-radius: 22px; background: rgba(255, 255, 255, 0.72);
+            box-shadow: 0 18px 50px rgba(150, 80, 20, 0.18); color: #5a2a0a; }
+          .nojs h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.12; letter-spacing: -0.03em; color: #c24a00; }
+          .nojs p { margin: 0 0 14px; }
+          .nojs__small { font-size: 0.92rem; opacity: 0.85; }
+          .nojs details { margin: 0 0 10px; border-radius: 14px; background: #fff; border: 1px solid rgba(194, 74, 0, 0.18); overflow: hidden; }
+          .nojs summary { cursor: pointer; padding: 14px 16px; font-weight: 700; color: #c24a00; list-style-position: inside; }
+          .nojs details[open] summary { border-bottom: 1px solid rgba(194, 74, 0, 0.14); }
+          .nojs ol, .nojs ul { margin: 0; padding: 14px 18px 14px 38px; }
+          .nojs li { margin: 0 0 8px; }
+          .nojs b { color: #7a3300; }
+          .nojs__btn { display: inline-block; margin-top: 6px; padding: 13px 22px; border-radius: 999px; background: #c24a00; color: #fff; font-weight: 700; text-decoration: none; }
+          .nojs__tip { margin-top: 16px; padding: 14px 16px; border-radius: 14px; background: #fff3e6; border: 1px dashed rgba(194, 74, 0, 0.4); }
+        </style>
+
+        <img class="nojs__logo" src="./vybe-logo.svg" alt="VYBE" width="520" height="137" />
+
+        <div class="nojs__card">
+          <h1 id="nojs-title">Ative o JavaScript para ver a VYBE</h1>
+          <p>
+            Este site usa animações em 3D, e elas só funcionam com o <b>JavaScript</b> ligado no navegador.
+            Leva menos de 1 minuto. Escolha o seu navegador abaixo:
+          </p>
+
+          <details open>
+            <summary>Chrome (Android ou computador)</summary>
+            <ol>
+              <li><b>Android:</b> toque nos três pontinhos (⋮) → <b>Configurações</b> → <b>Configurações do site</b> → <b>JavaScript</b> → ligue.</li>
+              <li><b>Computador:</b> clique nos três pontinhos (⋮) → <b>Configurações</b> → <b>Privacidade e segurança</b> → <b>Configurações do site</b> → <b>JavaScript</b> → marque <b>Os sites podem usar JavaScript</b>.</li>
+              <li>Volte para esta página e atualize.</li>
+            </ol>
+          </details>
+
+          <details open>
+            <summary>Safari no iPhone ou iPad</summary>
+            <ol>
+              <li>Abra os <b>Ajustes</b> do aparelho.</li>
+              <li>Vá em <b>Apps</b> → <b>Safari</b> (em versões mais antigas do iOS: direto em <b>Safari</b>).</li>
+              <li>Role até o fim, toque em <b>Avançado</b> e ligue <b>JavaScript</b>.</li>
+              <li>Volte ao Safari e atualize a página.</li>
+            </ol>
+          </details>
+
+          <details>
+            <summary>Safari no Mac</summary>
+            <ol>
+              <li>No menu <b>Safari</b>, abra <b>Ajustes</b> (ou <b>Preferências</b>).</li>
+              <li>Em <b>Segurança</b>, marque <b>Ativar JavaScript</b>, se a opção existir.</li>
+              <li>Nas versões mais novas, vá em <b>Avançado</b> e marque <b>Mostrar recursos para desenvolvedores web</b>. Depois, no menu <b>Desenvolvedor</b>, deixe <b>Desativar JavaScript</b> desmarcado.</li>
+              <li>Atualize a página.</li>
+            </ol>
+          </details>
+
+          <details>
+            <summary>Firefox</summary>
+            <ol>
+              <li><b>Computador:</b> digite <b>about:config</b> na barra de endereço e aceite o aviso.</li>
+              <li>Procure por <b>javascript.enabled</b> e, se estiver como <b>false</b>, clique no botão de alternar para ficar <b>true</b>.</li>
+              <li><b>Celular:</b> o JavaScript costuma vir ligado. Se não funcionar, veja as dicas "Se ainda não funcionar" abaixo.</li>
+              <li>Atualize a página.</li>
+            </ol>
+          </details>
+
+          <details>
+            <summary>Microsoft Edge</summary>
+            <ol>
+              <li>Clique nos três pontinhos (⋯) → <b>Configurações</b>.</li>
+              <li>Vá em <b>Cookies e permissões do site</b> → <b>JavaScript</b>.</li>
+              <li>Ligue <b>Permitido (recomendado)</b>.</li>
+              <li>Atualize a página.</li>
+            </ol>
+          </details>
+
+          <details>
+            <summary>Outro navegador (Samsung Internet, Opera, etc.)</summary>
+            <ul>
+              <li>Abra o menu do navegador → <b>Configurações</b>.</li>
+              <li>Procure por <b>JavaScript</b> (geralmente em "Configurações do site", "Privacidade" ou "Segurança") e deixe <b>ligado / permitido</b>.</li>
+              <li>Atualize a página.</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary>Se ainda não funcionar</summary>
+            <ul>
+              <li>Desligue extensões que bloqueiam scripts (como <b>NoScript</b>) ou deixe este site como permitido nelas.</li>
+              <li>Desative o <b>modo de economia de dados</b> ou "modo leve" do navegador.</li>
+              <li>Feche e abra o navegador de novo e entre outra vez no site.</li>
+              <li>Em computador de trabalho ou escola, o JavaScript pode estar bloqueado pela administração. Tente abrir no seu celular.</li>
+            </ul>
+          </details>
+
+          <p class="nojs__tip">
+            <b>Abriu pelo Instagram ou WhatsApp?</b> Toque nos três pontinhos (⋯) ou no ícone de compartilhar e escolha
+            <b>Abrir no navegador</b> (Chrome ou Safari). Muitas vezes isso já resolve.
+          </p>
+
+          <p class="nojs__small">Depois de ligar o JavaScript, atualize a página: puxe para baixo no celular, ou aperte <b>F5</b> (<b>Ctrl+R</b>) no computador.</p>
+          <a class="nojs__btn" href="./">Já ativei, tentar de novo</a>
+        </div>
+      </section>
+    </noscript>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -4,7 +4,7 @@ Site de uma marca fictícia de energéticos, feito como **projeto de portfólio*
 
 > A VYBE é uma marca de demonstração. A identidade visual e o site foram criados pela **Nexa** como vitrine do que dá para fazer em identidade, site e movimento.
 
-**Demo:** `https://SEU-ENDERECO.vercel.app` &nbsp;·&nbsp; **Instagram da marca:** [@vybe_energ](https://instagram.com/vybe_energ)
+**Demo:** `https://vybe-site-three.vercel.app/` &nbsp;·&nbsp; **Instagram da marca:** [@vybe_energ](https://instagram.com/vybe_energ)
 
 <!-- Coloque aqui um print ou GIF do site, por exemplo: ![VYBE](docs/preview.gif) -->
 
